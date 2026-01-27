@@ -1,0 +1,5 @@
+Scenario,Params,Name,Count,Avg_ms,Min_ms,Max_ms
+sampler,iters=100;vocab=50257;k=50;p=0.9;seed=42;topp_topk=true;softmax_topk=false;softmax_topp=true,Sampler_TopKQueue_NoSoftmax,100,0.0748796,0.070083,0.129583
+sampler,iters=100;vocab=50257;k=50;p=0.9;seed=42;topp_topk=true;softmax_topk=false;softmax_topp=true,Sampler_TopKSort_NoSoftmax,100,1.91922,1.76658,2.36963
+sampler,iters=100;vocab=50257;k=50;p=0.9;seed=42;topp_topk=true;softmax_topk=false;softmax_topp=true,Sampler_TopPTopK_Softmax,100,0.0660117,0.062208,0.09025
+sampler,iters=100;vocab=50257;k=50;p=0.9;seed=42;topp_topk=true;softmax_topk=false;softmax_topp=true,Sampler_TopP_Softmax,100,1.82777,1.75529,2.09542

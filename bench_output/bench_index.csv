@@ -1,0 +1,7 @@
+Scenario,Params,Name,Count,Avg_ms,Min_ms,Max_ms
+index_hits,iters=100;queries=1000;miss_rate=0;seed=42,Index_HashTable_Lookup,100,0.013998,0.0135,0.027667
+index_hits,iters=100;queries=1000;miss_rate=0;seed=42,Index_SortedIndex_Lookup,100,0.0768866,0.0745,0.097542
+index_misses,iters=100;queries=1000;miss_rate=1;seed=42,Index_HashTable_Lookup,100,0.00299166,0.00275,0.014291
+index_misses,iters=100;queries=1000;miss_rate=1;seed=42,Index_SortedIndex_Lookup,100,0.034791,0.033375,0.051459
+index_mixed,iters=100;queries=1000;miss_rate=0.2;seed=42,Index_HashTable_Lookup,100,0.0110558,0.010208,0.02875
+index_mixed,iters=100;queries=1000;miss_rate=0.2;seed=42,Index_SortedIndex_Lookup,100,0.0654254,0.062208,0.101416

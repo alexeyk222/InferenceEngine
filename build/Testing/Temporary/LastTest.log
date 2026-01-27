@@ -1,0 +1,356 @@
+Start testing: Jan 26 11:52 MSK
+----------------------------------------------------------
+1/19 Testing: StreamTest
+1/19 Test: StreamTest
+Command: "/Users/gpbu43278/notebooks/с++/AI_lab/build/test_stream"
+Directory: /Users/gpbu43278/notebooks/с++/AI_lab/build
+"StreamTest" start time: Jan 26 11:52 MSK
+Output:
+----------------------------------------------------------
+Testing FileStream...
+  Read test passed.
+  Out of bounds test passed.
+<end of output>
+Test time =   0.40 sec
+----------------------------------------------------------
+Test Passed.
+"StreamTest" end time: Jan 26 11:52 MSK
+"StreamTest" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/19 Testing: HashTableTest
+2/19 Test: HashTableTest
+Command: "/Users/gpbu43278/notebooks/с++/AI_lab/build/test_hashtable"
+Directory: /Users/gpbu43278/notebooks/с++/AI_lab/build
+"HashTableTest" start time: Jan 26 11:52 MSK
+Output:
+----------------------------------------------------------
+Testing HashTable...
+  HashTable tests passed.
+<end of output>
+Test time =   0.20 sec
+----------------------------------------------------------
+Test Passed.
+"HashTableTest" end time: Jan 26 11:52 MSK
+"HashTableTest" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/19 Testing: SequenceTest
+3/19 Test: SequenceTest
+Command: "/Users/gpbu43278/notebooks/с++/AI_lab/build/test_sequence"
+Directory: /Users/gpbu43278/notebooks/с++/AI_lab/build
+"SequenceTest" start time: Jan 26 11:52 MSK
+Output:
+----------------------------------------------------------
+Testing ArraySequence...
+  ArraySequence tests passed.
+Testing ListSequence...
+  ListSequence tests passed.
+<end of output>
+Test time =   0.19 sec
+----------------------------------------------------------
+Test Passed.
+"SequenceTest" end time: Jan 26 11:52 MSK
+"SequenceTest" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/19 Testing: LoaderTest
+4/19 Test: LoaderTest
+Command: "/Users/gpbu43278/notebooks/с++/AI_lab/build/test_loader"
+Directory: /Users/gpbu43278/notebooks/с++/AI_lab/build
+"LoaderTest" start time: Jan 26 11:52 MSK
+Output:
+----------------------------------------------------------
+Testing ModelFile Loader...
+  Loader test passed.
+<end of output>
+Test time =   0.20 sec
+----------------------------------------------------------
+Test Passed.
+"LoaderTest" end time: Jan 26 11:52 MSK
+"LoaderTest" time elapsed: 00:00:00
+----------------------------------------------------------
+
+5/19 Testing: OpsTest
+5/19 Test: OpsTest
+Command: "/Users/gpbu43278/notebooks/с++/AI_lab/build/test_ops"
+Directory: /Users/gpbu43278/notebooks/с++/AI_lab/build
+"OpsTest" start time: Jan 26 11:52 MSK
+Output:
+----------------------------------------------------------
+Testing Tensor Ops...
+  MatMul passed.
+  Add passed.
+  Add Broadcast passed.
+  Softmax passed.
+  LayerNorm passed.
+<end of output>
+Test time =   0.19 sec
+----------------------------------------------------------
+Test Passed.
+"OpsTest" end time: Jan 26 11:52 MSK
+"OpsTest" time elapsed: 00:00:00
+----------------------------------------------------------
+
+6/19 Testing: GraphTest
+6/19 Test: GraphTest
+Command: "/Users/gpbu43278/notebooks/с++/AI_lab/build/test_graph"
+Directory: /Users/gpbu43278/notebooks/с++/AI_lab/build
+"GraphTest" start time: Jan 26 11:52 MSK
+Output:
+----------------------------------------------------------
+Testing Compute Graph...
+  Topological Sort passed.
+  Execution passed.
+<end of output>
+Test time =   0.20 sec
+----------------------------------------------------------
+Test Passed.
+"GraphTest" end time: Jan 26 11:52 MSK
+"GraphTest" time elapsed: 00:00:00
+----------------------------------------------------------
+
+7/19 Testing: GraphBenchTest
+7/19 Test: GraphBenchTest
+Command: "/Users/gpbu43278/notebooks/с++/AI_lab/build/test_graph_bench"
+Directory: /Users/gpbu43278/notebooks/с++/AI_lab/build
+"GraphBenchTest" start time: Jan 26 11:52 MSK
+Output:
+----------------------------------------------------------
+Exported profile timings to bench_graph_test.csv
+Graph bench CLI smoke test passed.
+<end of output>
+Test time =   0.41 sec
+----------------------------------------------------------
+Test Passed.
+"GraphBenchTest" end time: Jan 26 11:52 MSK
+"GraphBenchTest" time elapsed: 00:00:00
+----------------------------------------------------------
+
+8/19 Testing: LmodAlignmentTest
+8/19 Test: LmodAlignmentTest
+Command: "/Users/gpbu43278/notebooks/с++/AI_lab/build/test_lmod_alignment"
+Directory: /Users/gpbu43278/notebooks/с++/AI_lab/build
+"LmodAlignmentTest" start time: Jan 26 11:52 MSK
+Output:
+----------------------------------------------------------
+Testing LMOD alignment...
+  Alignment passed.
+<end of output>
+Test time =   0.28 sec
+----------------------------------------------------------
+Test Passed.
+"LmodAlignmentTest" end time: Jan 26 11:52 MSK
+"LmodAlignmentTest" time elapsed: 00:00:00
+----------------------------------------------------------
+
+9/19 Testing: KVCacheTest
+9/19 Test: KVCacheTest
+Command: "/Users/gpbu43278/notebooks/с++/AI_lab/build/test_kvcache"
+Directory: /Users/gpbu43278/notebooks/с++/AI_lab/build
+"KVCacheTest" start time: Jan 26 11:52 MSK
+Output:
+----------------------------------------------------------
+Testing KVCache append-only...
+  Append-only passed.
+Testing KVCache ring window...
+  Ring window passed.
+Testing ring/append-only equivalence...
+  Equivalence passed.
+<end of output>
+Test time =   0.20 sec
+----------------------------------------------------------
+Test Passed.
+"KVCacheTest" end time: Jan 26 11:52 MSK
+"KVCacheTest" time elapsed: 00:00:00
+----------------------------------------------------------
+
+10/19 Testing: RuntimeTest
+10/19 Test: RuntimeTest
+Command: "/Users/gpbu43278/notebooks/с++/AI_lab/build/test_runtime"
+Directory: /Users/gpbu43278/notebooks/с++/AI_lab/build
+"RuntimeTest" start time: Jan 26 11:52 MSK
+Output:
+----------------------------------------------------------
+Testing TransformerRuntime...
+  Runtime Forward passed.
+<end of output>
+Test time =   0.19 sec
+----------------------------------------------------------
+Test Passed.
+"RuntimeTest" end time: Jan 26 11:52 MSK
+"RuntimeTest" time elapsed: 00:00:00
+----------------------------------------------------------
+
+11/19 Testing: SamplerTest
+11/19 Test: SamplerTest
+Command: "/Users/gpbu43278/notebooks/с++/AI_lab/build/test_sampler"
+Directory: /Users/gpbu43278/notebooks/с++/AI_lab/build
+"SamplerTest" start time: Jan 26 11:52 MSK
+Output:
+----------------------------------------------------------
+Testing Sampler...
+  Greedy passed.
+  Top-K passed.
+  Top-P passed.
+<end of output>
+Test time =   0.18 sec
+----------------------------------------------------------
+Test Passed.
+"SamplerTest" end time: Jan 26 11:52 MSK
+"SamplerTest" time elapsed: 00:00:00
+----------------------------------------------------------
+
+12/19 Testing: IntegrationTest
+12/19 Test: IntegrationTest
+Command: "/Users/gpbu43278/notebooks/с++/AI_lab/build/test_integration"
+Directory: /Users/gpbu43278/notebooks/с++/AI_lab/build
+"IntegrationTest" start time: Jan 26 11:52 MSK
+Output:
+----------------------------------------------------------
+Running Integration Test...
+Integration Test Passed!
+<end of output>
+Test time =   0.19 sec
+----------------------------------------------------------
+Test Passed.
+"IntegrationTest" end time: Jan 26 11:52 MSK
+"IntegrationTest" time elapsed: 00:00:00
+----------------------------------------------------------
+
+13/19 Testing: LoaderSafetyTest
+13/19 Test: LoaderSafetyTest
+Command: "/Users/gpbu43278/notebooks/с++/AI_lab/build/test_loader_safety"
+Directory: /Users/gpbu43278/notebooks/с++/AI_lab/build
+"LoaderSafetyTest" start time: Jan 26 11:52 MSK
+Output:
+----------------------------------------------------------
+Testing ModelFile Safety...
+  Caught expected invalid magic: InvalidFormat: Invalid file format: magic mismatch
+  Caught expected invalid version: InvalidFormat: Unsupported version: 99
+  Caught expected catalog offset: OutOfBounds: Catalog offset exceeds file size
+  Caught expected data offset: OutOfBounds: Data offset exceeds file size
+  Caught expected name offset: InvalidFormat: Invalid name offset for tensor 0
+  Caught expected shape offset: OutOfBounds: Shape data exceeds file size for tensor tensor1
+  Caught expected tensor data bounds: OutOfBounds: Tensor tensor1 exceeds file size
+Warning: Tensor tensor2 is not 64-byte aligned (offset: 1050)
+  Caught expected overlap: InvalidFormat: Overlapping tensors detected: tensor1 and tensor2
+<end of output>
+Test time =   0.21 sec
+----------------------------------------------------------
+Test Passed.
+"LoaderSafetyTest" end time: Jan 26 11:52 MSK
+"LoaderSafetyTest" time elapsed: 00:00:00
+----------------------------------------------------------
+
+14/19 Testing: SortedIndexTest
+14/19 Test: SortedIndexTest
+Command: "/Users/gpbu43278/notebooks/с++/AI_lab/build/test_sorted_index"
+Directory: /Users/gpbu43278/notebooks/с++/AI_lab/build
+"SortedIndexTest" start time: Jan 26 11:52 MSK
+Output:
+----------------------------------------------------------
+Testing SortedIndex...
+  SortedIndex tests passed.
+<end of output>
+Test time =   0.19 sec
+----------------------------------------------------------
+Test Passed.
+"SortedIndexTest" end time: Jan 26 11:52 MSK
+"SortedIndexTest" time elapsed: 00:00:00
+----------------------------------------------------------
+
+15/19 Testing: TokenizerTest
+15/19 Test: TokenizerTest
+Command: "/Users/gpbu43278/notebooks/с++/AI_lab/build/test_tokenizer"
+Directory: /Users/gpbu43278/notebooks/с++/AI_lab/build
+"TokenizerTest" start time: Jan 26 11:52 MSK
+Output:
+----------------------------------------------------------
+Testing Tokenizer...
+  Failed to load tokenizer: NotFound: Failed to open file: models/gpt2_vocab.bin
+  Make sure to run tools/convert_vocab.py and tools/convert_merges.py first.
+<end of output>
+Test time =   0.17 sec
+----------------------------------------------------------
+Test Passed.
+"TokenizerTest" end time: Jan 26 11:52 MSK
+"TokenizerTest" time elapsed: 00:00:00
+----------------------------------------------------------
+
+16/19 Testing: TensorViewTest
+16/19 Test: TensorViewTest
+Command: "/Users/gpbu43278/notebooks/с++/AI_lab/build/test_tensorview"
+Directory: /Users/gpbu43278/notebooks/с++/AI_lab/build
+"TensorViewTest" start time: Jan 26 11:52 MSK
+Output:
+----------------------------------------------------------
+Testing TensorView contiguity...
+Testing TensorView reshape contract...
+Testing ops contiguity checks...
+Testing MatMul with strided view...
+<end of output>
+Test time =   0.17 sec
+----------------------------------------------------------
+Test Passed.
+"TensorViewTest" end time: Jan 26 11:52 MSK
+"TensorViewTest" time elapsed: 00:00:00
+----------------------------------------------------------
+
+17/19 Testing: PriorityQueueTest
+17/19 Test: PriorityQueueTest
+Command: "/Users/gpbu43278/notebooks/с++/AI_lab/build/test_priority_queue"
+Directory: /Users/gpbu43278/notebooks/с++/AI_lab/build
+"PriorityQueueTest" start time: Jan 26 11:52 MSK
+Output:
+----------------------------------------------------------
+Testing TopKQueue basic...
+Testing TopKQueue partial fill...
+Testing TopKQueue duplicates...
+<end of output>
+Test time =   0.18 sec
+----------------------------------------------------------
+Test Passed.
+"PriorityQueueTest" end time: Jan 26 11:52 MSK
+"PriorityQueueTest" time elapsed: 00:00:00
+----------------------------------------------------------
+
+18/19 Testing: BenchIndexTest
+18/19 Test: BenchIndexTest
+Command: "/Users/gpbu43278/notebooks/с++/AI_lab/build/test_bench_index"
+Directory: /Users/gpbu43278/notebooks/с++/AI_lab/build
+"BenchIndexTest" start time: Jan 26 11:52 MSK
+Output:
+----------------------------------------------------------
+Testing bench index...
+Exported profile results to bench_index_test.csv
+Exported profile results to bench_index_test.csv
+Exported profile results to bench_index_test.csv
+  Bench index passed.
+<end of output>
+Test time =   0.18 sec
+----------------------------------------------------------
+Test Passed.
+"BenchIndexTest" end time: Jan 26 11:52 MSK
+"BenchIndexTest" time elapsed: 00:00:00
+----------------------------------------------------------
+
+19/19 Testing: BenchSamplerTest
+19/19 Test: BenchSamplerTest
+Command: "/Users/gpbu43278/notebooks/с++/AI_lab/build/test_bench_sampler"
+Directory: /Users/gpbu43278/notebooks/с++/AI_lab/build
+"BenchSamplerTest" start time: Jan 26 11:52 MSK
+Output:
+----------------------------------------------------------
+Testing bench sampler...
+Exported profile results to bench_sampler_test.csv
+  Bench sampler passed.
+<end of output>
+Test time =   0.18 sec
+----------------------------------------------------------
+Test Passed.
+"BenchSamplerTest" end time: Jan 26 11:52 MSK
+"BenchSamplerTest" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Jan 26 11:52 MSK

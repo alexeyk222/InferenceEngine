@@ -1,0 +1,20 @@
+StreamTest 39 0.010143
+HashTableTest 39 0.00504159
+LoaderTest 38 0.00513377
+OpsTest 37 0.00524938
+GraphTest 35 0.00558225
+KVCacheTest 34 0.00596588
+RuntimeTest 31 0.00622856
+SamplerTest 32 0.00560033
+IntegrationTest 29 0.00649625
+LoaderSafetyTest 26 0.00791873
+SortedIndexTest 25 0.00762056
+TokenizerTest 23 0.00750172
+GraphBenchTest 18 0.0230223
+LmodAlignmentTest 15 0.0185573
+TensorViewTest 15 0.0114169
+PriorityQueueTest 15 0.0122372
+BenchIndexTest 12 0.0151823
+BenchSamplerTest 12 0.0148689
+SequenceTest 9 0.0214544
+---
