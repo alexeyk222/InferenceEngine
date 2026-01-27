@@ -1,1 +1,2 @@
+models/*.lmod filter=lfs diff=lfs merge=lfs -text
 models/gpt2.lmod filter=lfs diff=lfs merge=lfs -text
